@@ -1,0 +1,21 @@
+# Logs: they can hold what an agent read and wrote. The example is made by hand.
+logs/
+*.jsonl
+!/example/guilty-run/example.jsonl
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+
+# Local settings
+.claude/settings.local.json
+.claude/*.local.*
+CLAUDE.local.md
+.vscode/
+.idea/
+.DS_Store
