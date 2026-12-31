@@ -1,4 +1,4 @@
-# Acta Agentium
+# ![Acta Agentium. It is written.](.github/assets/banner.svg)
 
 *Acta agentium*, "the deeds of those who act". It is *written*.
 
